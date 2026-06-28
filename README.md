@@ -4,26 +4,26 @@ Web Engineer based in Tokyo, Japan.
 
 ## 🛠 Tech Stack
 
-### Backend
+### ⚙️ Backend
 
 * Go
 * Echo
 * Python
 * FastAPI
 
-### Frontend
+### 🎨 Frontend
 
 * TypeScript
 * JavaScript
 * Next.js
 * React
 
-### Cloud & Infrastructure
+### ☁️ Cloud & Infrastructure
 
 * AWS
 * Google Cloud
 
-### DevOps & Tools
+### 🚀 DevOps & Tools
 
 * Git
 * GitHub
@@ -32,6 +32,10 @@ Web Engineer based in Tokyo, Japan.
 * Datadog
 * Claude Code
 * GitHub Copilot
+
+## 🏅 Certifications
+
+* 2024 Japan AWS All Certifications Engineers
 
 ## 📊 GitHub Stats
 
