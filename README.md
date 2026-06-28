@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm ys-1052 👋
 
-<!--
-**ys-1052/ys-1052** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Engineer based in Tokyo, Japan.
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Backend
+
+* Go
+* Echo
+* Python
+* FastAPI
+
+### Frontend
+
+* TypeScript
+* JavaScript
+* Next.js
+* React
+
+### Cloud & Infrastructure
+
+* AWS
+* Google Cloud
+
+### DevOps & Tools
+
+* Git
+* GitHub
+* GitHub Actions
+* New Relic
+* Datadog
+* Claude Code
+* GitHub Copilot
+
+## 📊 GitHub Stats
+
+<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=ys-1052&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ys-1052&layout=compact&theme=tokyonight&hide_border=true" /> </p>
+
+<p align="center"> <img src="https://streak-stats.demolab.com?user=ys-1052&theme=tokyonight&hide_border=true" /> </p>
+
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=ys-1052&theme=tokyo-night&hide_border=true" /> </p>
