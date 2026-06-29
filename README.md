@@ -1,4 +1,4 @@
-# Hi, I'm ys-1052 👋
+# Hi, I'm yoss 👋
 
 Web Engineer based in Tokyo, Japan.
 
